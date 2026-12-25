@@ -1,0 +1,4 @@
+__pycache__/
+*.log
+*.gcode
+*.3mf
